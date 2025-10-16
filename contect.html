@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REDSTORE</title>
+  <link rel="stylesheet" href="contect.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+  <div class="main">
+
+    <header>
+      <div class="logo">
+        <img src="./images/logo.jpg" alt="" width="125px">
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+
+          <li><a href="./product.html">Products</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./contect.html">Contact</a></li>
+          <li><a href="">Account</a></li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <section>
+    <img src="./images/Screenshot 2025-09-27 104628.png" alt="">
+
+    <div>
+      <h1>Contact Us</h1>
+      <div class="block">
+        <div>
+          <p>Full Name</p>
+          <input></input>
+          <hr>
+        </div>
+        <div>
+          <p>E-mail</p>
+          <input type="email"></input>
+          <hr>
+        </div>
+        <div>
+          <p>Message</p>
+          <input></input>
+          <hr>
+        </div>
+        <div class="btn">
+          <button>Contact Us</button>
+          <div class="icon">
+
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+        </div>
+        <div id="cursor"></div>
+      </div>
+    </div>
+  </section>
+  <script>
+    let cursor = document.querySelector('#cursor');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.x + 'px';
+      cursor.style.top = e.y + 'px';
+    })
+  </script>
+
+  <body>
